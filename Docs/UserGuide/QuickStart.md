@@ -5,10 +5,23 @@ version and platforms are listed in [Compatibility](../../COMPATIBILITY.md).
 
 ## Install the plugin
 
-You need Unreal Engine 5.6, 5.7, 5.8 or 5.9, its supported C++ toolchain (Visual Studio 2022 on
-Windows) and a C++ project. The plugin is delivered as source code, so it must be compiled, but you
-do not need to write C++ to use it from Blueprint. For a Blueprint-only project, first add an empty
-class with **Tools > New C++ Class**.
+You need Unreal Engine 5.6, 5.7, 5.8 or 5.9 on Windows. Choose one of two ways.
+
+**Compiled ZIP.** The editor needs no compiler, even in a Blueprint-only project.
+
+1. Close the editor.
+2. Download the ZIP of your engine version from the
+   [releases](https://github.com/Genialmanos/NativeDeepRL/releases). A ZIP made for one engine
+   version does not open in another one.
+3. Extract it in your project's `Plugins` folder, to get `Plugins/NativeDeepRL`. Create the
+   `Plugins` folder if it does not exist.
+
+If your project contains C++ code, Unreal compiles the plugin again with your project, from the
+sources of the ZIP.
+
+**Source code.** You need a C++ project and the C++ toolchain of your engine version (Visual Studio
+2022 on Windows). For a Blueprint-only project, first add an empty class with
+**Tools > New C++ Class**.
 
 1. Close the editor.
 2. Put the whole repository in your project's `Plugins` folder, for example as
@@ -17,9 +30,12 @@ class with **Tools > New C++ Class**.
    assets need, and `Content/__ExternalActors__` holds the actors of a demo map.
 3. Right-click your `.uproject` file, choose **Generate Visual Studio project files**, and build
    your project's **Development Editor / Win64** target.
-4. Open the project. If **Native Deep RL** is not enabled in **Edit > Plugins**, enable it and
+
+**Then, for both ways:**
+
+1. Open the project. If **Native Deep RL** is not enabled in **Edit > Plugins**, enable it and
    restart the editor.
-5. In the Content Browser settings, turn on **Show Plugin Content**.
+2. In the Content Browser settings, turn on **Show Plugin Content**.
 
 This is Unreal's usual
 [project plugin layout](https://dev.epicgames.com/documentation/en-us/unreal-engine/plugins-in-unreal-engine).
@@ -44,9 +60,11 @@ the 260-character limit.
 - Add the folder of any Blueprint campaign environment to the cook (see [Campaigns](Campaigns.md)).
 - For Grid World campaigns started with `-RLCampaign=`, start the game on the plugin's `Menu` map,
   as the default game map or on the command line.
+- Packaging needs the C++ toolchain of your engine version, with the compiled ZIP too.
 - The project must contain C++ code. A Blueprint-only project with the plugin in its `Plugins`
   folder is packaged without the plugin's code, and the game says that module `NativeDeepRL`
-  could not be found. A plugin installed in the engine does not have this limit.
+  could not be found. Add an empty class with **Tools > New C++ Class**, or install the compiled
+  ZIP in the engine instead, in `Engine/Plugins/Marketplace`.
 
 ## First included demonstration: Grid World
 

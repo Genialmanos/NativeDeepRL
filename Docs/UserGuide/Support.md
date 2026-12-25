@@ -8,7 +8,7 @@ This is a free beta, maintained by Génialmanos without any response-time commit
 
 | Symptom | What to check |
 | --- | --- |
-| Missing modules or incompatible binary | Build your project with a supported version of Unreal Engine (5.6 to 5.9) and its C++ toolchain; this repository contains no binary |
+| Missing modules or incompatible binary | Use the compiled ZIP made for your engine version (5.6 to 5.9), or build your C++ project: the repository itself contains no binary |
 | The packaged game says that module NativeDeepRL could not be found | The project has no C++ code: add a C++ class to it, or install the plugin in the engine |
 | Plugin assets are invisible | Enable Show Plugin Content and confirm the complete plugin Content directory was copied |
 | The menu or the log says "Campaigns need the GI_RL_Research GameInstance", or a menu launch lacks its experiment or campaign state | Set Project Settings > Maps & Modes > Game Instance Class to GI_RL_Research; a plugin copy does not install project settings |

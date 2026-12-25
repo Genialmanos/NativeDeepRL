@@ -27,20 +27,38 @@ it solves your environment.
 
 ## Install
 
-You need **Unreal Engine 5.6, 5.7, 5.8 or 5.9**, a **C++ project** and the
-[C++ toolchain](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine)
-of that engine version. This repository contains source code and content, without prebuilt
-binaries or trained models.
+You need **Unreal Engine 5.6, 5.7, 5.8 or 5.9** on Windows. Neither way below contains trained
+models.
+
+### Compiled ZIP
+
+This is the simplest way. The editor needs no compiler, even in a Blueprint-only project.
 
 1. Close the editor.
-2. Put this repository in your project's `Plugins` folder, for example:
+2. Download the ZIP of your engine version from the
+   [releases](https://github.com/Genialmanos/NativeDeepRL/releases).
+3. Extract it in your project's `Plugins` folder, to get `<YourProject>/Plugins/NativeDeepRL`.
+   Create the `Plugins` folder if it does not exist.
+4. Open the project and enable **Native Deep RL** in **Edit > Plugins** if it is not already.
+
+Packaging a game always needs the C++ toolchain, and a Blueprint-only project needs one more step:
+see [Packaged games](Docs/UserGuide/QuickStart.md#packaged-games).
+
+### Source code
+
+Choose this way to change the plugin or to follow its development. You need a **C++ project** and the
+[C++ toolchain](https://dev.epicgames.com/documentation/en-us/unreal-engine/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine)
+of your engine version.
+
+1. Close the editor.
+2. Put this repository in your project's `Plugins` folder:
 
    ```text
    cd <YourProject>/Plugins
    git clone https://github.com/Genialmanos/NativeDeepRL.git
    ```
 
-   Downloading the ZIP works too. Keep all folders together, `Config` included.
+   Keep all folders together, `Config` included.
 3. Regenerate the project files and build your project's editor target.
 4. Open the project and enable **Native Deep RL** in **Edit > Plugins** if it is not already.
 

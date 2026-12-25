@@ -20,6 +20,7 @@ at its date.
 
 | Date | Check | Result |
 | --- | --- | --- |
+| 25 December 2026 | Compiled ZIPs of 1.0.0-beta.1, one for each of 5.6.1, 5.7.4, 5.8.2 and 5.9.0, each extracted in two new projects on Windows | Blueprint-only project: the editor compiles nothing; 214 tests, 0 failed. C++ project that calls the plugin: editor build, packaged game (Development) and one campaign of four short runs completed |
 | 25 December 2026 | This repository in new C++ projects on Windows, one for each of 5.6.1, 5.7.4, 5.8.2 and 5.9.0: editor build, automation tests, and the four demo maps played in the editor | The same source code in every version, no compiler warning in the plugin. In each version: 214 tests, 0 failed, and the agents train |
 | 25 December 2026 | `RunUAT BuildPlugin` for Windows (editor, Development, Shipping) with each of the four versions | No error, no warning |
 | 25 December 2026 | Packaged Windows games (Development) made with each of the four versions, without a window: one campaign of four short runs (SAC, DQN, PPO, TD3) | Completed; the scores and the saved networks are identical in the four versions |

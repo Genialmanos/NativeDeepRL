@@ -2,7 +2,7 @@
 
 Versions are described in [Compatibility](COMPATIBILITY.md#version-policy).
 
-## 1.0.0-beta.1 — not released yet
+## 1.0.0-beta.1 — December 2026
 
 First public version, for Unreal Engine 5.6, 5.7, 5.8 and 5.9.
 

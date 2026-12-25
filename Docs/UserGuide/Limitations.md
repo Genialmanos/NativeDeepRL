@@ -54,7 +54,7 @@ guarantee that all other agent operations are transactional.
 Unreal Engine 5.6.1, 5.7.4, 5.8.2 and 5.9.0 were checked on Windows (editor and packaged games).
 Only 5.8.2 was checked as a packaged Linux game. The Linux editor, other engine versions, macOS,
 mobile and consoles are unverified. See [Compatibility](../../COMPATIBILITY.md) for the dated
-checks. The distribution contains no prebuilt binary and no pretrained model.
+checks. The compiled ZIPs are for Windows only, and no distribution contains a pretrained model.
 
 The menu runs the cart-pole maps as single experiments from its Parameters page; its
 campaigns cover Grid World with Deep Q-Learning only. Campaigns on continuous environments

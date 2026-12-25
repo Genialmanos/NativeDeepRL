@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Open folder outline. Original drawing for Native Deep RL. -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 15 430 L 15 90 Q 15 72 33 72 L 150 72 Q 160 72 166 80 L 192 117 Q 199 128 212 128 L 398 128 Q 416 128 416 146 L 416 232"/>
+    <path d="M 15 439 L 398 439 Q 408 439 413 430 L 487 258 Q 494 232 466 232 L 132 232 Q 116 232 109 246 Z"/>
+  </g>
+</svg>

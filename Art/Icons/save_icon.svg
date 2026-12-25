@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Save icon: floppy disk outline. Original drawing for Native Deep RL. -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="32" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 72 32 L 384 32 L 480 128 L 480 440 Q 480 480 440 480 L 72 480 Q 32 480 32 440 L 32 72 Q 32 32 72 32 Z"/>
+    <path d="M 176 32 L 176 136 Q 176 160 200 160 L 312 160 Q 336 160 336 136 L 336 32"/>
+    <path d="M 112 480 L 112 360 Q 112 320 152 320 L 360 320 Q 400 320 400 360 L 400 480"/>
+  </g>
+</svg>

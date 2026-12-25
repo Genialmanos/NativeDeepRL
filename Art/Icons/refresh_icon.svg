@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Refresh icon: two circular arrows. Original drawing for Native Deep RL. -->
+  <g id="half" fill="#000000" stroke="#000000">
+    <path d="M 384 128 A 181 181 0 0 0 75 256" fill="none" stroke-width="70"/>
+    <polygon points="10,262 140,262 75,358" stroke-width="20" stroke-linejoin="round"/>
+  </g>
+  <use href="#half" transform="rotate(180 256 256)"/>
+</svg>

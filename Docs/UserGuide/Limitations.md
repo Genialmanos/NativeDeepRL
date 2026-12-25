@@ -72,6 +72,6 @@ the reliability of an algorithm family.
 
 ## Future work
 
-Support for Unreal Engine 5.0 to 5.5 comes first. Convolutional and recurrent networks and a GPU
-backend are ideas for later: no date is promised. See
-[Compatibility](../../COMPATIBILITY.md) for the version policy.
+Convolutional and recurrent networks and a GPU backend are ideas for later: no date is promised.
+Engine versions before 5.6 are not planned for now. See [Compatibility](../../COMPATIBILITY.md) for
+the version policy.

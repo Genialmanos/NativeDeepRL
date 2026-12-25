@@ -1,5 +1,7 @@
 # Native Deep RL for Unreal Engine
 
+[Version française](Docs/French/README.md)
+
 Train and run reinforcement-learning agents inside Unreal Engine, from Blueprint. The neural
 networks, optimizers, replay memories and learning algorithms are written in C++ and run on the
 CPU. No Python, PyTorch or TensorFlow is needed.
@@ -82,7 +84,7 @@ The [quick start](Docs/UserGuide/QuickStart.md) explains training, evaluation, s
 | --- | --- |
 | Unreal Engine 5.6 to 5.9, Windows | Checked with 5.6.1, 5.7.4, 5.8.2 and 5.9.0: editor, Development and Shipping builds, packaged games |
 | Unreal Engine 5.8, Linux | Checked with 5.8.2: packaged game only. The Linux editor was not tried |
-| Older engine versions | Not supported yet. Versions from 5.0 to 5.5 are planned |
+| Older engine versions | Not supported, and not planned for now. Open an [issue](https://github.com/Genialmanos/NativeDeepRL/issues) if you need one |
 | macOS, consoles, mobile | Not supported |
 
 [Compatibility](COMPATIBILITY.md) lists the checks, their limits and the version policy.

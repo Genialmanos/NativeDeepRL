@@ -2,6 +2,10 @@
 
 Versions are described in [Compatibility](COMPATIBILITY.md#version-policy).
 
+## Unreleased
+
+- French copies of the README and of the Grid World and cart-pole studies, in `Docs/French`.
+
 ## 1.0.0-beta.1 — December 2026
 
 First public version, for Unreal Engine 5.6, 5.7, 5.8 and 5.9.

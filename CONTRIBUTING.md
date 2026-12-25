@@ -50,7 +50,8 @@ project contains the author's `CampaignPresets` tables.
 - Blueprint owns the environments, the presentation and the order of the steps. Prefer C++
   functions with explicit inputs and outputs over functions that search for actors or change
   Blueprint variables.
-- Write names, comments, log messages and documents in English.
+- Write names, comments, log messages and documents in English. `Docs/French` holds French copies of
+  the README and of the studies: the English text is the reference.
 - Add or update a test when you change an algorithm, a file format or a public function.
 - The redirects in `Config/DefaultDeep_Learning_and_Reinforcement_Learning.ini` keep old assets
   loading. Add new ones if you rename something, and never remove the existing ones.

@@ -9,7 +9,8 @@
 Both modules declare the platforms Win64 and Linux. Unreal does not build the plugin's code for
 other platforms. The same source code and the same assets serve every supported engine version. The
 assets are saved with 5.6, the oldest one, because an asset does not open in an engine older than
-the one that saved it. Versions from 5.0 to 5.5 are planned next.
+the one that saved it. Older versions are not planned for now: open an
+[issue](https://github.com/Genialmanos/NativeDeepRL/issues) if you need one.
 
 ## What was checked
 

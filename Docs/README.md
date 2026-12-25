@@ -1,5 +1,7 @@
 # Documentation
 
+The README and the studies also exist [in French](French/README.md).
+
 ## User guide
 
 | Document | Content |

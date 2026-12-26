@@ -4,6 +4,8 @@ Versions are described in [Compatibility](COMPATIBILITY.md#version-policy).
 
 ## Unreleased
 
+- The built-in campaign of the menu starts again. The rows of `DT_RLCampaign` were out of date and were
+  refused; they are now a short comparison of DQN and Rainbow in the Grid World, with three seeds each.
 - French copies of the README and of the Grid World and cart-pole studies, in `Docs/French`.
 
 ## 1.0.0-beta.1 — December 2026

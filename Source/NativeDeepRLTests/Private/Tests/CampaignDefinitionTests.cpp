@@ -68,6 +68,12 @@ bool FCampaignDefinitionValidation::RunTest(const FString&)
 	const FString Config=ConfigJson();
 	const FString Preset=TEXT("{\"preset_name\":\"Test\",\"repeat_count\":2,\"seed_start\":123,\"seed_step\":1,\"config\":")+Config+TEXT("}");
 	FString Error;
+	{
+		// The menu selects this source by default, so the shipped table must pass the campaign checks.
+		UDataTable* BuiltIn=nullptr; TArray<FName> Rows; TArray<int32> Repeats;
+		if(!TestTrue(TEXT("The built-in campaign is accepted"),URLCampaignDefinitionFunctionLibrary::LoadCampaignSource(TEXT("Built-in DataTable"),Schema(),BuiltIn,Rows,Repeats,Error))) AddError(Error);
+		TestTrue(TEXT("The built-in campaign has a bounded duration"),URLCampaignDefinitionFunctionLibrary::EstimateCampaignDuration(BuiltIn,Rows,false,0).Bounded);
+	}
 	FRLCampaignQueueEntry Queue;
 	TestTrue(TEXT("Text seeds retain exact int32 precision"),URLCampaignDefinitionFunctionLibrary::ParseCampaignQueueEntry(TEXT("preset"),TEXT("1"),TEXT("2147483647"),TEXT("0"),Queue,Error));
 	TestEqual(TEXT("Seed is not rounded through float"),Queue.SeedStart,MAX_int32);

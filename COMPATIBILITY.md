@@ -4,6 +4,7 @@
 
 | Plugin version | Unreal Engine | Platforms |
 | --- | --- | --- |
+| 1.0.0 | 5.6, 5.7, 5.8 and 5.9 (checked with 5.6.1, 5.7.4, 5.8.2 and 5.9.0) | Windows (Win64); Linux x86_64 for packaged games, checked with 5.8.2 only |
 | 1.0.0-beta.1 | 5.6, 5.7, 5.8 and 5.9 (checked with 5.6.1, 5.7.4, 5.8.2 and 5.9.0) | Windows (Win64); Linux x86_64 for packaged games, checked with 5.8.2 only |
 
 Both modules declare the platforms Win64 and Linux. Unreal does not build the plugin's code for
@@ -21,6 +22,9 @@ at its date.
 
 | Date | Check | Result |
 | --- | --- | --- |
+| 26 December 2026 | Compiled ZIPs of 1.0.0, one for each of 5.6.1, 5.7.4, 5.8.2 and 5.9.0, each extracted in two new projects on Windows | Blueprint-only project: the editor compiles nothing; 214 tests, 0 failed. C++ project that calls the plugin: editor build, packaged game (Development) and one campaign of four short runs completed |
+| 26 December 2026 | 1.0.0 installed in the engine, for each of 5.7.4, 5.8.2 and 5.9.0, and used by an empty Blueprint-only project | 214 tests, 0 failed; the four demo maps play in the editor |
+| 26 December 2026 | `RunUAT BuildPlugin` of 1.0.0 (editor, Development, Shipping): Windows with each of the four versions, and Linux games with 5.8.2 | No error, no compiler warning |
 | 25 December 2026 | Compiled ZIPs of 1.0.0-beta.1, one for each of 5.6.1, 5.7.4, 5.8.2 and 5.9.0, each extracted in two new projects on Windows | Blueprint-only project: the editor compiles nothing; 214 tests, 0 failed. C++ project that calls the plugin: editor build, packaged game (Development) and one campaign of four short runs completed |
 | 25 December 2026 | This repository in new C++ projects on Windows, one for each of 5.6.1, 5.7.4, 5.8.2 and 5.9.0: editor build, automation tests, and the four demo maps played in the editor | The same source code in every version, no compiler warning in the plugin. In each version: 214 tests, 0 failed, and the agents train |
 | 25 December 2026 | `RunUAT BuildPlugin` for Windows (editor, Development, Shipping) with each of the four versions | No error, no warning |
@@ -60,10 +64,10 @@ marked **Experimental**: they can change in a minor version.
 
 ## Version policy
 
-- Versions follow `major.minor.patch`. A beta adds a suffix, for example `1.0.0-beta.1`. The
+- Versions follow `major.minor.patch`. A beta adds a suffix, for example `1.1.0-beta.1`. The
   descriptor's `Version` number increases with each release.
-- During the beta, anything can change between two versions. The changelog says what breaks.
-- After 1.0.0: a patch fixes, a minor version adds, and only a major version breaks the Blueprint
+- During a beta, anything can change between two versions. The changelog says what breaks.
+- From 1.0.0: a patch fixes, a minor version adds, and only a major version breaks the Blueprint
   nodes, structures and file formats that are not marked Experimental.
 - Each release names the engine versions it was checked with, and provides one ZIP per engine
   version.

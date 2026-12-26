@@ -13,7 +13,7 @@ TensorFlow ne sont nécessaires.
 *La démo de swing-up : une politique SAC entraînée par le plugin a redressé le pendule et le garde
 en équilibre.*
 
-C'est une **bêta**. Le plugin est gratuit et open source, sous [licence MIT](../../LICENSE.txt).
+Le plugin est gratuit et open source, sous [licence MIT](../../LICENSE.txt).
 
 ## Algorithmes d'apprentissage
 

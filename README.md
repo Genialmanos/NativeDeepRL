@@ -10,7 +10,7 @@ CPU. No Python, PyTorch or TensorFlow is needed.
 
 *The swing-up demo: a SAC policy trained by the plugin raised the pole and keeps it balanced.*
 
-This is a **beta**. The plugin is free and open source, under the [MIT License](LICENSE.txt).
+The plugin is free and open source, under the [MIT License](LICENSE.txt).
 
 ## Learning algorithms
 

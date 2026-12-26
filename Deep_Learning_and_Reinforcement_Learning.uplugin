@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
-	"Version": 1,
-	"VersionName": "1.0.0-beta.1",
+	"Version": 2,
+	"VersionName": "1.0.0",
 	"FriendlyName": "Native Deep RL",
 	"Description": "Native CPU deep reinforcement learning for Blueprint: neural networks, optimizers, replay buffers, DQN with Rainbow extensions, DDPG, TD3, SAC and PPO.",
 	"Category": "AI",
@@ -11,7 +11,7 @@
 	"MarketplaceURL": "",
 	"SupportURL": "mailto:Genialmanos@proton.me",
 	"CanContainContent": true,
-	"IsBetaVersion": true,
+	"IsBetaVersion": false,
 	"IsExperimentalVersion": false,
 	"Installed": false,
 	"Modules": [

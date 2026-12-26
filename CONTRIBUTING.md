@@ -80,8 +80,8 @@ For the maintainer:
    [compatibility table](COMPATIBILITY.md) with what was really checked.
 2. Build and test in a new project. Run `RunUAT BuildPlugin` for each supported engine, with an
    output folder outside the repository. `Config/FilterPlugin.ini` lists the extra files it keeps.
-3. Commit, then create the tag `v<VersionName>`, for example `v1.0.0-beta.1`.
+3. Commit, then create the tag `v<VersionName>`, for example `v1.0.0`.
 4. Make one ZIP per engine version from its package, in a top folder named `NativeDeepRL` and
    without the `.pdb` files. Test each ZIP in a new Blueprint-only project and in a new C++ project.
-5. Publish a GitHub release from this tag, with these ZIPs. Tick **Set as a pre-release** while the
-   plugin is in beta.
+5. Publish a GitHub release from this tag, with these ZIPs. Tick **Set as a pre-release** only for a
+   beta.

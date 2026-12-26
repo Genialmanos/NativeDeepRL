@@ -1,6 +1,6 @@
 # Support and troubleshooting
 
-This is a free beta, maintained by Génialmanos without any response-time commitment. Open an
+This plugin is free. Génialmanos maintains it without any response-time commitment. Open an
 [issue](https://github.com/Genialmanos/NativeDeepRL/issues) for a bug or a question, or write to
 [Genialmanos@proton.me](mailto:Genialmanos@proton.me).
 

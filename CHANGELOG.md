@@ -2,7 +2,11 @@
 
 Versions are described in [Compatibility](COMPATIBILITY.md#version-policy).
 
-## Unreleased
+## 1.0.0 — December 2026
+
+First version without the beta label, for Unreal Engine 5.6, 5.7, 5.8 and 5.9. From now on, versions
+follow the rules of the [version policy](COMPATIBILITY.md#version-policy). The learning code and the
+file formats are those of 1.0.0-beta.1: existing models still load.
 
 - The built-in campaign of the menu starts again. The rows of `DT_RLCampaign` were out of date and were
   refused; they are now a short comparison of DQN and Rainbow in the Grid World, with three seeds each.

@@ -133,6 +133,4 @@ Les rapports de bug, les questions et les pull requests sont les bienvenus. La p
 ## Licence
 
 Le code et les assets originaux sont sous [licence MIT](../../LICENSE.txt), copyright 2026
-Génialmanos. Conservez sa notice quand vous les redistribuez. La dynamique du cart-pole suit la
-formulation de Gymnasium, dont la licence se trouve dans les
-[notices de tiers](../../THIRD_PARTY_NOTICES.md). Unreal Engine garde sa propre licence.
+Génialmanos. Conservez sa notice quand vous les redistribuez. Unreal Engine garde sa propre licence.

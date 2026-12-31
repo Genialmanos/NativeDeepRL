@@ -109,6 +109,4 @@ to build and test the plugin. The [changelog](CHANGELOG.md) lists the changes of
 ## License
 
 The original code and assets are under the [MIT License](LICENSE.txt), copyright 2026 Génialmanos.
-Keep its notice when you redistribute them. The cart-pole dynamics follow the formulation of
-Gymnasium, whose license is in the [third-party notices](THIRD_PARTY_NOTICES.md). Unreal Engine
-keeps its own license.
+Keep its notice when you redistribute them. Unreal Engine keeps its own license.
